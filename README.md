@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 | 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
+| 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level
 
