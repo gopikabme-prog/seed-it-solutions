@@ -1,9 +1,9 @@
 {
   "version": 1,
   "problems": {
-    "Q0.3": {
-      "questionId": "Q0.3",
-      "title": "Print Percent Symbols",
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -11,10 +11,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
-      "lastSolvedAt": "2026-12-16T16:25:39.562Z"
+      "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
+      "lastSolvedAt": "2026-12-16T16:25:40.506Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T16:25:39.562Z"
+  "lastSynced": "2026-12-16T16:25:40.506Z"
 }
